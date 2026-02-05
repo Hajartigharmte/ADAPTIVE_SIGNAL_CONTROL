@@ -1,4 +1,4 @@
-credits:
+<img width="1859" height="940" alt="image" src="https://github.com/user-attachments/assets/fc674af7-8ad3-4f5c-aa84-809d7b36a7f4" />credits:
 This Project Was Made By 4  students :
 
 houssam bengourou
@@ -150,3 +150,7 @@ This project is open-source. See the LICENSE file for details.
 ✉️ Contact
 
 Project Link: https://github.com/houssam-icon/ADAPTIVE_SIGNAL_CONTROL
+
+Dépôt dupliqué sur mon compte pour valorisation personnelle du projet.
+
+
